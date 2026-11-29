@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:02:12.303731+00:00",
+  "updated": "2026-11-29T23:47:04.591294+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T17:59:59.199518+00:00",
+      "time": "2026-11-29T23:44:37.726838+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]kz/users/702643930/profile"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T17:59:59.199518+00:00",
+      "time": "2026-11-29T23:44:37.726838+00:00",
       "url": "hxxps[://]www[.]365securestation[.]com/AccountSelectionPage/c?c=5b31b555-7a00-4359-b9a2-ff25aa063552-21c7cd50-4640-4d1f-95db-9c3268b5a2c5"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T17:59:59.199518+00:00",
+      "time": "2026-11-29T23:44:37.726838+00:00",
       "url": "hxxps[://]sfopr[.]github[.]io/fedex/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T17:59:59.199518+00:00",
+      "time": "2026-11-29T23:44:37.726838+00:00",
       "url": "hxxps[://]metamaskrlmxten[.]gitbook[.]io/us"
     }
   ]
