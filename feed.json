@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:29:09.403962+00:00",
+  "updated": "2026-11-29T09:03:13.725595+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T01:27:44.967193+00:00",
+      "time": "2026-11-29T09:00:19.524580+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]et/users/1302653936/profile/"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T01:27:44.967193+00:00",
+      "time": "2026-11-29T09:00:19.524580+00:00",
       "url": "hxxps[://]www[.]dbs-bank[.]net/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T01:27:44.967193+00:00",
+      "time": "2026-11-29T09:00:19.524580+00:00",
       "url": "hxxps[://]nacadvisor[.]com/admin/iparceldhl/index[.]html?email=zenon@35be8e27f3e034cc2b313e15d87939967778[.]org/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-11-29T01:27:44.967193+00:00",
+      "time": "2026-11-29T09:00:19.524580+00:00",
       "url": "hxxp[://]liveledger-wallet[.]typedream[.]app/"
     }
   ]
