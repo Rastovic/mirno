@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-02T04:47:50.489862+00:00",
+  "updated": "2026-12-03T04:27:07.101069+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
-      "id": "world-djeca-20261202",
+      "id": "world-djeca-20261203",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 25)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 10)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 25)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 10)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-02T04:46:07.750269+00:00",
-      "url": "hxxps[://]www[.]roblox[.]com[.]ss/users/6714926237/profile"
+      "time": "2026-12-03T04:25:19.747521+00:00",
+      "url": "hxxp[://]roblox[.]ly/communities/1371631068/xias-hood"
     },
     {
-      "id": "world-banka-20261202",
+      "id": "world-banka-20261203",
       "title": "Novi phishing za banke i plaćanje",
       "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 1)",
       "title_en": "New phishing for banks and payments",
@@ -24,32 +24,32 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-02T04:46:07.750269+00:00",
-      "url": "hxxps[://]dmb-secure-matrix-rapid-fa1b[.]mountviewpharmaceutical[.]workers[.]dev/15bc51c7751c/"
+      "time": "2026-12-03T04:25:19.747521+00:00",
+      "url": "hxxp[://]www[.]comcast-myxfinity-payments[.]165-154-235-118[.]cpanel[.]site/appsbill/verify?verify=pagesprocess_53055"
     },
     {
-      "id": "world-dostava-20261202",
+      "id": "world-dostava-20261203",
       "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 2)",
+      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 8)",
       "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 2)",
+      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 8)",
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-02T04:46:07.750269+00:00",
-      "url": "hxxp[://]enegzvoxti-tzacoups-mnw6akuyd-5w2tjpnsio[.]pages[.]dev/"
+      "time": "2026-12-03T04:25:19.747521+00:00",
+      "url": "hxxps[://]image-upscaling[.]net/upscaling/en[.]html"
     },
     {
-      "id": "world-kripto-20261202",
+      "id": "world-kripto-20261203",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 12)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 21)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 12)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 21)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-02T04:46:07.750269+00:00",
-      "url": "hxxps[://]cairo-ledger-industrial[.]pages[.]dev/"
+      "time": "2026-12-03T04:25:19.747521+00:00",
+      "url": "hxxp[://]nexplavorenthis-tremquazolarium-vexandralorius-zormethix[.]pages[.]dev/"
     }
   ]
 }
