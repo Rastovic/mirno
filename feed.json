@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:04:41.522400+00:00",
+  "updated": "2026-12-04T22:04:56.733189+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-04T14:01:52.060232+00:00",
+      "time": "2026-12-04T22:03:48.706105+00:00",
       "url": "hxxps[://]wider-republic-menus-open[.]trycloudflare[.]com/apps/tiktok/?i=264395"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-04T14:01:52.060232+00:00",
+      "time": "2026-12-04T22:03:48.706105+00:00",
       "url": "hxxp[://]surakshahospitals[.]com/210%20Medical%20DOC/public/commerzbank/login[.]php"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-04T14:01:52.060232+00:00",
+      "time": "2026-12-04T22:03:48.706105+00:00",
       "url": "hxxps[://]mydpd[.]mpwjs[.]cc/track-ch"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-04T14:01:52.060232+00:00",
+      "time": "2026-12-04T22:03:48.706105+00:00",
       "url": "hxxps[://]metam0sk-wallet[.]gitbook[.]io/"
     }
   ]
