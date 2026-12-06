@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:02:11.740523+00:00",
+  "updated": "2026-12-06T10:39:08.582547+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-06T02:01:22.979574+00:00",
+      "time": "2026-12-06T10:37:32.879548+00:00",
       "url": "hxxps[://]www[.]roblox[.]rw/users/229919960003/profile"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-06T02:01:22.979574+00:00",
+      "time": "2026-12-06T10:37:32.879548+00:00",
       "url": "hxxps[://]easy-bank-landing-page-omega[.]vercel[.]app/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-06T02:01:22.979574+00:00",
+      "time": "2026-12-06T10:37:32.879548+00:00",
       "url": "hxxps[://]fontv[.]cc/dpd/ch?sRbjy=maRn31Kz"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-06T02:01:22.979574+00:00",
+      "time": "2026-12-06T10:37:32.879548+00:00",
       "url": "hxxps[://]www[.]binance-news[.]blogspot[.]com/"
     }
   ]
