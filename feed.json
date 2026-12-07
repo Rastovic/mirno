@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:49:02.707571+00:00",
+  "updated": "2026-12-07T09:09:02.593314+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-07T00:47:34.579806+00:00",
+      "time": "2026-12-07T09:07:55.365477+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]ss/games/105381869445953/Get-Petted-by-Makima?privateServerLinkCode=42402517281703347256839888083671"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-07T00:47:34.579806+00:00",
+      "time": "2026-12-07T09:07:55.365477+00:00",
       "url": "hxxps[://]auth-secure[.]me/E[.]fpM3yNBhyxYenalNfA?/redirect?url=studio-ops/schedule-update2026/12/04"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-07T00:47:34.579806+00:00",
+      "time": "2026-12-07T09:07:55.365477+00:00",
       "url": "hxxps[://]postafile-masspat[.]wasmer[.]app/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-07T00:47:34.579806+00:00",
+      "time": "2026-12-07T09:07:55.365477+00:00",
       "url": "hxxps[://]www[.]kucoinrewards[.]blogspot[.]com/"
     }
   ]
