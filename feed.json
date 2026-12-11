@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-11T01:44:14.277459+00:00",
+  "updated": "2026-12-11T17:15:25.583206+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
       "id": "world-djeca-20261211",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 24)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 2)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 24)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 2)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-11T01:43:08.761223+00:00",
-      "url": "hxxps[://]roblox[.]com[.]gr/games/15694891095/CLANS-Combat-Arena?privateServerLinkCode=26676135374151735703107772519650&game_id=15694891095&game_name=CLANS-Combat-Arena"
+      "time": "2026-12-11T17:14:12.564102+00:00",
+      "url": "hxxps[://]www[.]roblox[.]com[.]et/communities/7947109941/Theyknowland25"
     },
     {
       "id": "world-banka-20261211",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 2)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 3)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 2)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 3)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-11T01:43:08.761223+00:00",
-      "url": "hxxps[://]_wildcard_[.]austlambco[.]com/delivery/update/admin[.]html?eta=delel8@7103c031b2eb6b09eff02b4fb1263a490543[.]net"
+      "time": "2026-12-11T17:14:12.564102+00:00",
+      "url": "hxxps[://]auth-secure[.]me/E[.]JzQN2bhVJkrnusY"
     },
     {
       "id": "world-dostava-20261211",
       "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 2)",
+      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 1)",
       "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 2)",
+      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 1)",
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-11T01:43:08.761223+00:00",
-      "url": "hxxp[://]dhlexpresssouthboston[.]nolig[.]com/jobs"
+      "time": "2026-12-11T17:14:12.564102+00:00",
+      "url": "hxxps[://]ylpt5-6u4-dpdb-dl6vz-10122026-aa[.]pages[.]dev/welcome?welcome=108301087216066&token248=108301087216066&name_token136=Mistray%20Art"
     },
     {
       "id": "world-kripto-20261211",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 5)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 4)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 5)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 4)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-11T01:43:08.761223+00:00",
-      "url": "hxxps[://]ledger-dan[.]pages[.]dev/fr"
+      "time": "2026-12-11T17:14:12.564102+00:00",
+      "url": "hxxps[://]welcome-ledger-to-com-strt-cdn[.]typedream[.]app/"
     }
   ]
 }
