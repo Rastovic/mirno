@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-15T15:50:06.636611+00:00",
+  "updated": "2026-12-16T07:33:12.744657+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
-      "id": "world-djeca-20261215",
+      "id": "world-djeca-20261216",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 18)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 26)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 18)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 26)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-15T15:48:59.485593+00:00",
-      "url": "hxxps[://]garena-free-fire-k7f-roblox[.]en[.]programy[.]net[.]pl/"
+      "time": "2026-12-16T07:31:47.744810+00:00",
+      "url": "hxxps[://]www[.]roblox[.]com[.]ss/users/2659386004/profile"
     },
     {
-      "id": "world-banka-20261215",
+      "id": "world-banka-20261216",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 6)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 5)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 6)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 5)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-15T15:48:59.485593+00:00",
-      "url": "hxxps[://]paypal-support-portal[.]com/"
+      "time": "2026-12-16T07:31:47.744810+00:00",
+      "url": "hxxps[://]redtiger-www-scotiabank-com[.]mybcgam[.]com/global/en/global-site[.]html"
     },
     {
-      "id": "world-dostava-20261215",
+      "id": "world-dostava-20261216",
       "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 4)",
+      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 5)",
       "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 4)",
+      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 5)",
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-15T15:48:59.485593+00:00",
-      "url": "hxxps[://]gemini[.]alybot[.]dpdns[.]org/"
+      "time": "2026-12-16T07:31:47.744810+00:00",
+      "url": "hxxps[://]avciemlak[.]net/dhl/login[.]htm"
     },
     {
-      "id": "world-kripto-20261215",
+      "id": "world-kripto-20261216",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 15)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 9)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 15)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 9)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-15T15:48:59.485593+00:00",
-      "url": "hxxp[://]a7ab-4522-coinbase-listing-evm[.]pages[.]dev/"
+      "time": "2026-12-16T07:31:47.744810+00:00",
+      "url": "hxxps[://]call-ledger-20v[.]pages[.]dev/"
     }
   ]
 }
