@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:29:49.008791+00:00",
+  "updated": "2026-12-17T06:20:33.029199+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T00:27:47.209588+00:00",
+      "time": "2026-12-17T06:19:11.905699+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]pt/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=08023925143516806444568088490647"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T00:27:47.209588+00:00",
+      "time": "2026-12-17T06:19:11.905699+00:00",
       "url": "hxxps[://]vpbank[.]zdeals[.]vn/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T00:27:47.209588+00:00",
+      "time": "2026-12-17T06:19:11.905699+00:00",
       "url": "hxxps[://]mydpd[.]opzhm[.]help/track-ch"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T00:27:47.209588+00:00",
+      "time": "2026-12-17T06:19:11.905699+00:00",
       "url": "hxxps[://]kuiycoin-org[.]gitbook[.]io/"
     }
   ]
