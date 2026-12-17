@@ -1,55 +1,43 @@
 {
-  "updated": "2026-12-17T06:20:33.029199+00:00",
+  "updated": "2026-12-17T13:34:02.676162+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
-  "count": 4,
+  "count": 3,
   "cards": [
     {
       "id": "world-djeca-20261217",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 18)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 5)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 18)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 5)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T06:19:11.905699+00:00",
-      "url": "hxxps[://]www[.]roblox[.]com[.]pt/games/110351569067280/DO-NOT-JOIN?privateServerLinkCode=08023925143516806444568088490647"
+      "time": "2026-12-17T13:32:47.992104+00:00",
+      "url": "hxxps[://]www[.]roblox[.]com[.]ss/games/111280465469719/Neon-Coast-CRIME-CITY?privateServerLinkCode=74929695362134612440342175178348"
     },
     {
       "id": "world-banka-20261217",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 2)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 5)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 2)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 5)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T06:19:11.905699+00:00",
-      "url": "hxxps[://]vpbank[.]zdeals[.]vn/"
-    },
-    {
-      "id": "world-dostava-20261217",
-      "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 1)",
-      "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 1)",
-      "category": "dostava",
-      "severity": "srednji",
-      "region": "world",
-      "time": "2026-12-17T06:19:11.905699+00:00",
-      "url": "hxxps[://]mydpd[.]opzhm[.]help/track-ch"
+      "time": "2026-12-17T13:32:47.992104+00:00",
+      "url": "hxxps[://]dbsbanklimited[.]loadness[.]com/DBSBankLimited?DBSBankLimited=aGFubmFodGF5QGRicy5jb20="
     },
     {
       "id": "world-kripto-20261217",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 29)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 2)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 29)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 2)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T06:19:11.905699+00:00",
-      "url": "hxxps[://]kuiycoin-org[.]gitbook[.]io/"
+      "time": "2026-12-17T13:32:47.992104+00:00",
+      "url": "hxxp[://]ledger-live-desktop[.]square[.]site/"
     }
   ]
 }
