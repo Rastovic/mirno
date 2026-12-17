@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:34:02.676162+00:00",
+  "updated": "2026-12-17T18:44:10.140262+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 3,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T13:32:47.992104+00:00",
+      "time": "2026-12-17T18:43:14.984241+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]ss/games/111280465469719/Neon-Coast-CRIME-CITY?privateServerLinkCode=74929695362134612440342175178348"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T13:32:47.992104+00:00",
+      "time": "2026-12-17T18:43:14.984241+00:00",
       "url": "hxxps[://]dbsbanklimited[.]loadness[.]com/DBSBankLimited?DBSBankLimited=aGFubmFodGF5QGRicy5jb20="
     },
     {
@@ -36,7 +36,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-17T13:32:47.992104+00:00",
+      "time": "2026-12-17T18:43:14.984241+00:00",
       "url": "hxxp[://]ledger-live-desktop[.]square[.]site/"
     }
   ]
