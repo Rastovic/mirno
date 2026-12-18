@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:51:34.795380+00:00",
+  "updated": "2026-12-18T07:26:02.524180+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T01:50:03.860235+00:00",
+      "time": "2026-12-18T07:25:10.457433+00:00",
       "url": "hxxps[://]www[.]roblox[.]ss/communities/8603608010/OUTFITss"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T01:50:03.860235+00:00",
+      "time": "2026-12-18T07:25:10.457433+00:00",
       "url": "hxxp[://]97ee1[.]tailoper[.]at/cnbcard/web_sms_activate[.]php"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T01:50:03.860235+00:00",
+      "time": "2026-12-18T07:25:10.457433+00:00",
       "url": "hxxps[://]mydpd[.]gwtbo[.]help/track-ch"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T01:50:03.860235+00:00",
+      "time": "2026-12-18T07:25:10.457433+00:00",
       "url": "hxxps[://]support-wallet-ledger-live-logincdn[.]vercel[.]app/"
     }
   ]
