@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18T07:26:02.524180+00:00",
+  "updated": "2026-12-18T14:09:47.455551+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
-  "count": 4,
+  "count": 3,
   "cards": [
     {
       "id": "world-djeca-20261218",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 9)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 5)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 9)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 5)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T07:25:10.457433+00:00",
-      "url": "hxxps[://]www[.]roblox[.]ss/communities/8603608010/OUTFITss"
+      "time": "2026-12-18T14:08:22.424610+00:00",
+      "url": "hxxp[://]store[.]steampoweredq[.]com/"
     },
     {
       "id": "world-banka-20261218",
@@ -24,32 +24,20 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T07:25:10.457433+00:00",
-      "url": "hxxp[://]97ee1[.]tailoper[.]at/cnbcard/web_sms_activate[.]php"
-    },
-    {
-      "id": "world-dostava-20261218",
-      "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 2)",
-      "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 2)",
-      "category": "dostava",
-      "severity": "srednji",
-      "region": "world",
-      "time": "2026-12-18T07:25:10.457433+00:00",
-      "url": "hxxps[://]mydpd[.]gwtbo[.]help/track-ch"
+      "time": "2026-12-18T14:08:22.424610+00:00",
+      "url": "hxxps[://]vezuviy[.]shop/wp-content/languages/euamgow/tsprwaj/ijugxhm/hot/bankjje[.]html#haletlab@2fdb485e95c4f20e4221ae0ff089dad47792[.]com"
     },
     {
       "id": "world-kripto-20261218",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 10)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 8)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 10)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 8)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-18T07:25:10.457433+00:00",
-      "url": "hxxps[://]support-wallet-ledger-live-logincdn[.]vercel[.]app/"
+      "time": "2026-12-18T14:08:22.424610+00:00",
+      "url": "hxxps[://]loginmetamasklogin[.]gitbook[.]io/"
     }
   ]
 }
