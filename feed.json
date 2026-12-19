@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:26:09.789664+00:00",
+  "updated": "2026-12-19T17:45:04.855231+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-19T13:24:52.723995+00:00",
+      "time": "2026-12-19T17:43:36.033794+00:00",
       "url": "hxxp[://]yohannesdemeke189-stack[.]github[.]io/Snapchat-login"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-19T13:24:52.723995+00:00",
+      "time": "2026-12-19T17:43:36.033794+00:00",
       "url": "hxxps[://]updatepassword[.]authpaypal[.]app/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-19T13:24:52.723995+00:00",
+      "time": "2026-12-19T17:43:36.033794+00:00",
       "url": "hxxps[://]mydpd[.]pzmds[.]xyz/track-ch"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-19T13:24:52.723995+00:00",
+      "time": "2026-12-19T17:43:36.033794+00:00",
       "url": "hxxps[://]support-wallet-ledger-live-login-cd-five[.]vercel[.]app/ledger%20form/verify[.]html/"
     }
   ]
