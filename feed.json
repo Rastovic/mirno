@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:31:51.996678+00:00",
+  "updated": "2026-12-20T08:48:19.810302+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-20T02:31:02.881486+00:00",
+      "time": "2026-12-20T08:47:35.892384+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]ss/communities/3086969899/GiveawayGroup"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-20T02:31:02.881486+00:00",
+      "time": "2026-12-20T08:47:35.892384+00:00",
       "url": "hxxp[://]ripple-bank-ss[.]vercel[.]app/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-20T02:31:02.881486+00:00",
+      "time": "2026-12-20T08:47:35.892384+00:00",
       "url": "hxxp[://]eportal-dhl-dududahjhxggaub5[.]westeurope-01[.]azurewebsites[.]net/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-20T02:31:02.881486+00:00",
+      "time": "2026-12-20T08:47:35.892384+00:00",
       "url": "hxxps[://]binance[.]crn452t99[.]support/"
     }
   ]
