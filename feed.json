@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:39:55.359162+00:00",
+  "updated": "2026-12-23T22:21:01.249450+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T17:38:48.434414+00:00",
+      "time": "2026-12-23T22:20:05.844075+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]et/games/120926508889714/eating-rocks-simulator?privateServerLinkCode=29776265187243320540779985243582"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T17:38:48.434414+00:00",
+      "time": "2026-12-23T22:20:05.844075+00:00",
       "url": "hxxps[://]securepayment[.]att-mobility[.]com/securepayment/data/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T17:38:48.434414+00:00",
+      "time": "2026-12-23T22:20:05.844075+00:00",
       "url": "hxxps[://]mydpd[.]igweb[.]help/track-ch/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T17:38:48.434414+00:00",
+      "time": "2026-12-23T22:20:05.844075+00:00",
       "url": "hxxp[://]binance-withdrawal-hold[.]pages[.]dev/"
     }
   ]
