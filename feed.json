@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-23T10:37:38.131377+00:00",
+  "updated": "2026-12-23T17:39:55.359162+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
       "id": "world-djeca-20261223",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 22)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 16)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 22)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 16)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T10:36:31.153414+00:00",
-      "url": "hxxps[://]www[.]roblox[.]com[.]et/games/118372546535316/1-Bubble-Gum-Escape?privateServerLinkCode=27114116549588106773334845736290"
+      "time": "2026-12-23T17:38:48.434414+00:00",
+      "url": "hxxps[://]www[.]roblox[.]com[.]et/games/120926508889714/eating-rocks-simulator?privateServerLinkCode=29776265187243320540779985243582"
     },
     {
       "id": "world-banka-20261223",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 6)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 1)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 6)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 1)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T10:36:31.153414+00:00",
+      "time": "2026-12-23T17:38:48.434414+00:00",
       "url": "hxxps[://]securepayment[.]att-mobility[.]com/securepayment/data/"
     },
     {
       "id": "world-dostava-20261223",
       "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 2)",
+      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 4)",
       "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 2)",
+      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 4)",
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T10:36:31.153414+00:00",
-      "url": "hxxps[://]www[.]dhlreggio[.]andrewebsite[.]it/"
+      "time": "2026-12-23T17:38:48.434414+00:00",
+      "url": "hxxps[://]mydpd[.]igweb[.]help/track-ch/"
     },
     {
       "id": "world-kripto-20261223",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 10)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 11)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 10)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 11)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T10:36:31.153414+00:00",
-      "url": "hxxps[://]ns2[.]coinbex[.]app/"
+      "time": "2026-12-23T17:38:48.434414+00:00",
+      "url": "hxxp[://]binance-withdrawal-hold[.]pages[.]dev/"
     }
   ]
 }
