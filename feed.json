@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:29:34.089396+00:00",
+  "updated": "2026-12-23T10:37:38.131377+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T03:27:05.872701+00:00",
+      "time": "2026-12-23T10:36:31.153414+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]et/games/118372546535316/1-Bubble-Gum-Escape?privateServerLinkCode=27114116549588106773334845736290"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T03:27:05.872701+00:00",
+      "time": "2026-12-23T10:36:31.153414+00:00",
       "url": "hxxps[://]securepayment[.]att-mobility[.]com/securepayment/data/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T03:27:05.872701+00:00",
+      "time": "2026-12-23T10:36:31.153414+00:00",
       "url": "hxxps[://]www[.]dhlreggio[.]andrewebsite[.]it/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-23T03:27:05.872701+00:00",
+      "time": "2026-12-23T10:36:31.153414+00:00",
       "url": "hxxps[://]ns2[.]coinbex[.]app/"
     }
   ]
