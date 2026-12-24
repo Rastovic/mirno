@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T02:49:41.490095+00:00",
+  "updated": "2026-12-24T09:34:16.311646+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 3,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-24T02:48:52.768916+00:00",
+      "time": "2026-12-24T09:33:27.628340+00:00",
       "url": "hxxps[://]u[.]to/roblox-com-users-45122223-profile-ynsuig/wQjkIg"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-24T02:48:52.768916+00:00",
+      "time": "2026-12-24T09:33:27.628340+00:00",
       "url": "hxxp[://]paypal-konto[.]wasmer[.]app/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-24T02:48:52.768916+00:00",
+      "time": "2026-12-24T09:33:27.628340+00:00",
       "url": "hxxps[://]mkskm-ledger-pro[.]pages[.]dev/"
     }
   ]
