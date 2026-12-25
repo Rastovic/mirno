@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-25T08:25:26.318126+00:00",
+  "updated": "2026-12-25T15:52:38.069473+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
       "id": "world-djeca-20261225",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 18)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 22)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 18)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 22)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T08:24:06.910316+00:00",
-      "url": "hxxps[://]www[.]roblox[.]et/users/5392218533/profile"
+      "time": "2026-12-25T15:51:40.041319+00:00",
+      "url": "hxxps[://]roblox[.]com[.]ss/games/920587237/DAY-24-Adopt-Me?privateServerLinkCode=37827328193267699056542654974926"
     },
     {
       "id": "world-banka-20261225",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 4)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 10)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 4)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 10)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T08:24:06.910316+00:00",
-      "url": "hxxps[://]secure[.]new[.]hr-rewards[.]com/education_redirect_second?475d964a-0243-46bf-aefd-66da26254efa"
+      "time": "2026-12-25T15:51:40.041319+00:00",
+      "url": "hxxps[://]owa[.]inboxadmin[.]org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/"
     },
     {
       "id": "world-dostava-20261225",
@@ -36,20 +36,20 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T08:24:06.910316+00:00",
-      "url": "hxxp[://]timgig[.]dpdns[.]org/"
+      "time": "2026-12-25T15:51:40.041319+00:00",
+      "url": "hxxps[://]fedex[.]jobaid[.]shop/query"
     },
     {
       "id": "world-kripto-20261225",
       "title": "Lažni kripto alati i novčanici",
-      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 11)",
+      "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 14)",
       "title_en": "Fake crypto tools and wallets",
-      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 11)",
+      "body_en": "Fake „recovery/wallet“ tools steal your wallet. There is no legit tool to „recover“ crypto. (seen today: 14)",
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T08:24:06.910316+00:00",
-      "url": "hxxp[://]wallet-audit[.]vercel[.]app/"
+      "time": "2026-12-25T15:51:40.041319+00:00",
+      "url": "hxxps[://]exxo-wallett[.]webflow[.]io/"
     }
   ]
 }
