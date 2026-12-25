@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:52:38.069473+00:00",
+  "updated": "2026-12-25T20:58:43.570752+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T15:51:40.041319+00:00",
+      "time": "2026-12-25T20:57:44.404326+00:00",
       "url": "hxxps[://]roblox[.]com[.]ss/games/920587237/DAY-24-Adopt-Me?privateServerLinkCode=37827328193267699056542654974926"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T15:51:40.041319+00:00",
+      "time": "2026-12-25T20:57:44.404326+00:00",
       "url": "hxxps[://]owa[.]inboxadmin[.]org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T15:51:40.041319+00:00",
+      "time": "2026-12-25T20:57:44.404326+00:00",
       "url": "hxxps[://]fedex[.]jobaid[.]shop/query"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-25T15:51:40.041319+00:00",
+      "time": "2026-12-25T20:57:44.404326+00:00",
       "url": "hxxps[://]exxo-wallett[.]webflow[.]io/"
     }
   ]
