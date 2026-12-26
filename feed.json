@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:49:45.048080+00:00",
+  "updated": "2026-12-26T06:51:32.047249+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-26T00:48:26.913987+00:00",
+      "time": "2026-12-26T06:49:22.867951+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]ss/users/2270432306/profile"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-26T00:48:26.913987+00:00",
+      "time": "2026-12-26T06:49:22.867951+00:00",
       "url": "hxxps[://]51c015ee[.]adobesecureportal[.]pages[.]dev/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-26T00:48:26.913987+00:00",
+      "time": "2026-12-26T06:49:22.867951+00:00",
       "url": "hxxps[://]parcelforce[.]204-168-249-21[.]cpanel[.]site/de/auth[.]php"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-26T00:48:26.913987+00:00",
+      "time": "2026-12-26T06:49:22.867951+00:00",
       "url": "hxxp[://]coinbases-support[.]vercel[.]app/"
     }
   ]
