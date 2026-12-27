@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:16:13.793332+00:00",
+  "updated": "2026-12-27T23:01:42.277105+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-27T19:15:25.024843+00:00",
+      "time": "2026-12-27T23:00:26.274198+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]ps/communities/9229674342/unset#!/about"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-27T19:15:25.024843+00:00",
+      "time": "2026-12-27T23:00:26.274198+00:00",
       "url": "hxxp[://]securemechasus[.]202[.]155[.]9[.]51[.]backname[.]io/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-27T19:15:25.024843+00:00",
+      "time": "2026-12-27T23:00:26.274198+00:00",
       "url": "hxxps[://]fedex-consignment[.]onrender[.]com/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-27T19:15:25.024843+00:00",
+      "time": "2026-12-27T23:00:26.274198+00:00",
       "url": "hxxps[://]trustwallet[.]com-acc[.]cc/"
     }
   ]
