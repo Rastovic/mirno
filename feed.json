@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:50:10.782374+00:00",
+  "updated": "2026-12-29T11:48:19.915600+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-29T03:47:56.938854+00:00",
+      "time": "2026-12-29T11:46:26.386388+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]pt/games/18365686347/shutting-down?privateServerLinkCode=21390399105138538835561013443829"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-29T03:47:56.938854+00:00",
+      "time": "2026-12-29T11:46:26.386388+00:00",
       "url": "hxxps[://]nenadic[.]net/secure[.]wm-no[.]glb[.]mail/comcast[.]net/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-29T03:47:56.938854+00:00",
+      "time": "2026-12-29T11:46:26.386388+00:00",
       "url": "hxxps[://]aramex[.]deliverystatus-qt[.]com/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-29T03:47:56.938854+00:00",
+      "time": "2026-12-29T11:46:26.386388+00:00",
       "url": "hxxp[://]landmark-ledger-app-demo[.]pages[.]dev/"
     }
   ]
