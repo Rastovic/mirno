@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-28T21:14:54.557493+00:00",
+  "updated": "2026-12-29T03:50:10.782374+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
     {
-      "id": "world-djeca-20261228",
+      "id": "world-djeca-20261229",
       "title": "Lažni linkovi ciljaju gejmere i djecu",
-      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 30)",
+      "body": "Kruže lažni „pokloni/free“ linkovi (Roblox, Discord...) koji kradu nalog. Reci djetetu da ne klikće. (viđeno danas: 18)",
       "title_en": "Fake links target gamers and kids",
-      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 30)",
+      "body_en": "Fake „free/gift“ links (Roblox, Discord...) steal accounts. Tell your child not to click. (seen today: 18)",
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-28T21:13:38.165075+00:00",
-      "url": "hxxps[://]www[.]roblox[.]com[.]ss/games/125466848790058/UPDFur-Infection-Lite-VR?privateServerLinkCode=67290872946242764815068724158716"
+      "time": "2026-12-29T03:47:56.938854+00:00",
+      "url": "hxxps[://]www[.]roblox[.]com[.]pt/games/18365686347/shutting-down?privateServerLinkCode=21390399105138538835561013443829"
     },
     {
-      "id": "world-banka-20261228",
+      "id": "world-banka-20261229",
       "title": "Novi phishing za banke i plaćanje",
-      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 7)",
+      "body": "Lažne „login/secure“ stranice kradu podatke kartice i naloga. Ne unosi ništa preko linka iz poruke. (viđeno danas: 10)",
       "title_en": "New phishing for banks and payments",
-      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 7)",
+      "body_en": "Fake „login/secure“ pages steal card and account details. Don't enter anything via a link in a message. (seen today: 10)",
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-28T21:13:38.165075+00:00",
-      "url": "hxxps[://]citibank-billing[.]framer[.]website/"
+      "time": "2026-12-29T03:47:56.938854+00:00",
+      "url": "hxxps[://]nenadic[.]net/secure[.]wm-no[.]glb[.]mail/comcast[.]net/"
     },
     {
-      "id": "world-dostava-20261228",
+      "id": "world-dostava-20261229",
       "title": "Lažna obavještenja o paketu i carini",
-      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 3)",
+      "body": "Poruke „platite carinu/dostavu“ vode na lažne stranice. Prava pošta ne traži plaćanje preko linka. (viđeno danas: 5)",
       "title_en": "Fake parcel and customs notices",
-      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 3)",
+      "body_en": "„Pay customs/delivery“ messages lead to fake sites. Real post never asks to pay via a link. (seen today: 5)",
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-28T21:13:38.165075+00:00",
-      "url": "hxxps[://]aramex[.]deliverystatus-au[.]com/"
+      "time": "2026-12-29T03:47:56.938854+00:00",
+      "url": "hxxps[://]aramex[.]deliverystatus-qt[.]com/"
     },
     {
-      "id": "world-kripto-20261228",
+      "id": "world-kripto-20261229",
       "title": "Lažni kripto alati i novčanici",
       "body": "Kruže lažni „recovery/wallet“ alati koji kradu novčanik. Nema legalnog alata za „povrat“ kripta. (viđeno danas: 12)",
       "title_en": "Fake crypto tools and wallets",
@@ -48,8 +48,8 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-28T21:13:38.165075+00:00",
-      "url": "hxxps[://]support-coinbase-help[.]vercel[.]app/"
+      "time": "2026-12-29T03:47:56.938854+00:00",
+      "url": "hxxp[://]landmark-ledger-app-demo[.]pages[.]dev/"
     }
   ]
 }
