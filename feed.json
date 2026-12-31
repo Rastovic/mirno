@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:50:35.202004+00:00",
+  "updated": "2026-12-31T08:43:11.747833+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-31T01:49:30.191686+00:00",
+      "time": "2026-12-31T08:41:30.390736+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]in/users/480245586/profile"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-31T01:49:30.191686+00:00",
+      "time": "2026-12-31T08:41:30.390736+00:00",
       "url": "hxxp[://]paypalcorp[.]blogspot[.]com/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-31T01:49:30.191686+00:00",
+      "time": "2026-12-31T08:41:30.390736+00:00",
       "url": "hxxp[://]ylpt5-6u4-dpdb-dl6vz-10122026-aa[.]pages[.]dev/welcome/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2026-12-31T01:49:30.191686+00:00",
+      "time": "2026-12-31T08:41:30.390736+00:00",
       "url": "hxxps[://]kucoinloign[.]gitbook[.]io/us"
     }
   ]
