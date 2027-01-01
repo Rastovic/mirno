@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:57:25.441427+00:00",
+  "updated": "2027-01-01T10:29:58.358896+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 2,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-01T02:56:36.624970+00:00",
+      "time": "2027-01-01T10:29:09.514851+00:00",
       "url": "hxxps[://]www[.]roblox[.]com[.]pt/games/17625359962/RIVALS?privateServerLinkCode=14070169127911708003952536742983"
     },
     {
@@ -24,7 +24,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-01T02:56:36.624970+00:00",
+      "time": "2027-01-01T10:29:09.514851+00:00",
       "url": "hxxps[://]520[.]binance-bn[.]cn/zh-hans/cn/index[.]html/"
     }
   ]
