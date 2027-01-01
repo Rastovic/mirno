@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:24:53.755317+00:00",
+  "updated": "2027-01-01T23:55:09.230812+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 3,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-01T18:24:03.892166+00:00",
+      "time": "2027-01-01T23:54:20.299722+00:00",
       "url": "hxxps[://]wwwl-roblox[.]com/login?returlUrl=600072954"
     },
     {
@@ -24,7 +24,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-01T18:24:03.892166+00:00",
+      "time": "2027-01-01T23:54:20.299722+00:00",
       "url": "hxxps[://]aramex[.]deliverystatus-qh[.]com/"
     },
     {
@@ -36,7 +36,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-01T18:24:03.892166+00:00",
+      "time": "2027-01-01T23:54:20.299722+00:00",
       "url": "hxxps[://]metamask-docs-git-feat-branding-consensys-ddffed67[.]vercel[.]app/"
     }
   ]
