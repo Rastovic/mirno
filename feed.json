@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:49:28.329370+00:00",
+  "updated": "2027-01-02T10:57:04.702820+00:00",
   "source": "abuse.ch URLhaus, OpenPhish, crt.sh (javni feedovi)",
   "count": 4,
   "cards": [
@@ -12,7 +12,7 @@
       "category": "djeca",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-02T03:48:38.564686+00:00",
+      "time": "2027-01-02T10:55:54.764100+00:00",
       "url": "hxxp[://]roblox[.]com[.]pt/communities/722799972079/Salis3D"
     },
     {
@@ -24,7 +24,7 @@
       "category": "banka",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-02T03:48:38.564686+00:00",
+      "time": "2027-01-02T10:55:54.764100+00:00",
       "url": "hxxp[://]www[.]webmall[.]pmbnews[.]in/secureshare[.]html"
     },
     {
@@ -36,7 +36,7 @@
       "category": "dostava",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-02T03:48:38.564686+00:00",
+      "time": "2027-01-02T10:55:54.764100+00:00",
       "url": "hxxps[://]aramex[.]deliverystatus-qp[.]com/"
     },
     {
@@ -48,7 +48,7 @@
       "category": "kripto",
       "severity": "srednji",
       "region": "world",
-      "time": "2027-01-02T03:48:38.564686+00:00",
+      "time": "2027-01-02T10:55:54.764100+00:00",
       "url": "hxxps[://]our-ledger-4qe[.]pages[.]dev/"
     }
   ]
